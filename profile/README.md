@@ -9,6 +9,7 @@
 <p>
   <a href="https://megawave-fusion.github.io/">聚变知识库</a> ·
   <a href="https://github.com/Megawave-Fusion/Cold-Cylinder">Cold-Cylinder</a> ·
+  <a href="https://github.com/Megawave-Fusion/PetraWave">PetraWave</a> ·
   <a href="mailto:research@megawavefusion.com">联系我们</a>
 </p>
 
@@ -30,6 +31,7 @@
 | --- | --- | --- |
 | **Fusion Stacks · 聚变知识库** | 按物理过程组织的中文知识库，涵盖聚变原理、装置、辅助加热、仿真、材料与工程，配有公式、图解和文献来源。 | [在线阅读](https://megawave-fusion.github.io/) · [仓库](https://github.com/Megawave-Fusion/Megawave-Fusion.github.io) |
 | **Cold-Cylinder** | 圆柱几何下的天线与冷等离子体工作台，用于研究给定天线电流的波数谱、场响应、传播与吸收。 | [项目与文档](https://github.com/Megawave-Fusion/Cold-Cylinder) |
+| **PetraWave** | 基于 Petra-M 的磁约束等离子体射频波加热代码，包含 2.5D 热等离子体算例与 TORIC 对照。 | [项目与文档](https://github.com/Megawave-Fusion/PetraWave) |
 
 ## 交流与合作
 
